@@ -24,6 +24,16 @@ public class StringPool {
         System.out.println(str9.equals(str10)); 
         System.out.println(str9 == str11); // true, both are in string pool
         System.out.println(str9.equals(str11)); // true, same content
+
+        String str12 = "Hello";
+        String str13 = new String("Hello");
+        String str14 = str13.intern();
+        System.out.println("str14: " + str14);
+        System.out.println("str13 == str14: " + (str13 == str14)); 
+        System.out.println("str12 == str13: " + (str12 == str13));
+        System.out.println(str12.equals(str13));
+        System.out.println(str13.equals(str14));
+
     }
     
 }
